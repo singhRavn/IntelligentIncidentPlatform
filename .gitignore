@@ -1,0 +1,8 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+state/
+usage.json
+.DS_Store
